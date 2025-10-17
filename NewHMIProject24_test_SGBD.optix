@@ -1,0 +1,52 @@
+Project:
+ Name: NewHMIProject24_test_SGBD
+ GUID: b560cde6ad376ac1bb9b8bb53dc73287
+ ProjectNamespaceIndex: 9
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.6
+ CoreVersion: 4.2
+ Dependencies:
+  2:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 5.0
+  3:
+   Uri: 'urn:FTOptix:UI'
+   Module: FTOptix.UI
+   Version: 18.1
+  4:
+   Uri: 'urn:FTOptix:DataLogger'
+   Module: FTOptix.DataLogger
+   Version: 2.0
+  5:
+   Uri: 'urn:FTOptix:Store'
+   Module: FTOptix.Store
+   Version: 1.0
+  6:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 7.1
+  7:
+   Uri: 'urn:FTOptix:NativeUI'
+   Module: FTOptix.NativeUI
+   Version: 3.1
+  8:
+   Uri: 'urn:FTOptix:SQLiteStore'
+   Module: FTOptix.SQLiteStore
+   Version: 1.0
+ Statistics:
+  TotalNodeCount: 168
+  Objects: 70
+  ObjectTypes: 1
+  Variables: 97
+  VariableTypes: 0
+  DataTypes: 0
+  Methods: 0
+  References: 22
+  ReferenceTypes: 0
+  Files: 7
+ Nodes:
+ - File: Nodes/NewHMIProject24_test_SGBD.yaml
